@@ -1,0 +1,17 @@
+Lebenslauf
+Kim Beispiel
+DevOps Engineer, kim.beispiel@example.com
+
+Profil
+DevOps Engineer mit 7 Jahren Berufserfahrung in der Cloud.
+
+Berufserfahrung
+DevOps Engineer, Beispiel GmbH, Hamburg, 2021 - heute
+- Betrieb von Kubernetes-Clustern (AKS) auf Azure
+- Infrastruktur mit Terraform, Pipelines mit Azure DevOps
+- Container mit Docker, Monitoring mit Prometheus und Grafana
+Systemadministrator, Muster AG, 2019 - 2021
+- Linux-Server, Bash- und Python-Skripte
+
+Sprachen
+Deutsch (Muttersprache), Englisch (C1), Französisch (B1)

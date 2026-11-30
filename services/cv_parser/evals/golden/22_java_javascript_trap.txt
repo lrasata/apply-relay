@@ -1,0 +1,9 @@
+Ari Sample
+Java Engineer
+
+Experience
+Java Engineer, Example Telecom, 2016 - present
+- Java 17, Spring, Kafka, PostgreSQL
+- Wrote internal tooling in JavaScript occasionally
+
+Languages: English, German

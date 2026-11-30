@@ -1,0 +1,12 @@
+Jamie Lorem
+Junior Cloud Engineer
+
+Experience
+Junior Cloud Engineer, Example Energy, 2024 - present
+- Python automation on AWS, Terraform for small stacks
+- Containers with Docker (basic); no production Kubernetes experience yet
+Working student IT, Example Utility, 2023 - 2024
+
+Next goals: Kubernetes certification, learning Golang
+
+Languages: English, Hindi (native)

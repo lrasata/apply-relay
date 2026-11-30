@@ -1,0 +1,10 @@
+Reese Fixture
+Python Developer
+
+Experience
+Python Developer, Example Science, 2019 to now
+- Data APIs with Python and PostgreSQL, deployed on AWS Lambda
+- Event-driven processing with SQS and SNS
+Software Tester, Example QA, 2016 to 2019
+
+Languages: English, Portuguese (native)

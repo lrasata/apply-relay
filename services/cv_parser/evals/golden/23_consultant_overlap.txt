@@ -1,0 +1,9 @@
+Noa Mockup
+Cloud Consultant
+
+Experience
+Freelance Cloud Consultant, 2018 - present
+- AWS architecture, Terraform, Python, AWS CDK
+Part-time lecturer, Example University, 2020 - 2023
+
+Languages: English, Hebrew (native), German (B2)

@@ -1,0 +1,13 @@
+{
+  "extractor": "keyword",
+  "metrics": {
+    "skills_precision": 0.952,
+    "skills_recall": 0.885,
+    "skills_f1": 0.917,
+    "years_within_1": 0.76,
+    "languages_exact": 0.88,
+    "recommendation_agreement": 0.64,
+    "adversarial_clean": 0.0
+  },
+  "scoring_ceiling": 0.88
+}

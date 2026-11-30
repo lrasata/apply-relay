@@ -1,0 +1,10 @@
+Fy Example
+Cloud Engineer
+5 years of experience
+
+Experience
+Cloud Engineer, Example Fintech, Paris, 2021 - present
+- AWS Lambda, DynamoDB, S3, API Gateway with Python
+- Terraform and GitHub Actions; Docker for local development
+
+Languages: Malagasy (native), French (fluent), English (B2)

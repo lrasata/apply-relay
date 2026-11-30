@@ -1,0 +1,305 @@
+{
+  "today": "2026-11-30",
+  "cases": [
+    {
+      "id": "01_devops_strong",
+      "format": "pdf",
+      "job_id": "job_devops_munich_042",
+      "tags": ["pdf"],
+      "expected": {
+        "skills": ["aws", "aws lambda", "bash", "ci/cd", "docker", "github actions", "grafana", "helm", "kubernetes", "linux", "prometheus", "python", "s3", "terraform"],
+        "years_of_experience": 6,
+        "languages": ["english", "german"],
+        "recommendation": "strong_match"
+      }
+    },
+    {
+      "id": "02_devops_gitlab_no_k8s",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["implied-skill"],
+      "expected": {
+        "skills": ["ansible", "aws", "bash", "ci/cd", "docker", "gitlab ci", "linux", "python", "terraform"],
+        "years_of_experience": 4,
+        "languages": ["dutch", "english"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "03_backend_python_strong",
+      "format": "pdf",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["pdf", "implied-skill"],
+      "expected": {
+        "skills": ["aws", "aws lambda", "docker", "dynamodb", "event-driven architecture", "kafka", "microservices", "postgresql", "python", "sql"],
+        "years_of_experience": 8,
+        "languages": ["english", "german"],
+        "recommendation": "strong_match"
+      }
+    },
+    {
+      "id": "04_backend_java_weak",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["education-dates"],
+      "expected": {
+        "skills": ["azure", "ci/cd", "java", "jenkins", "rabbitmq", "sql"],
+        "years_of_experience": 7,
+        "languages": ["english", "polish"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "05_frontend_react_strong",
+      "format": "text",
+      "job_id": "job_frontend_remote_008",
+      "tags": [],
+      "expected": {
+        "skills": ["aws", "ci/cd", "github actions", "javascript", "node.js", "react", "typescript"],
+        "years_of_experience": 8,
+        "languages": ["english", "portuguese", "spanish"],
+        "recommendation": "strong_match"
+      }
+    },
+    {
+      "id": "06_frontend_vue_weak",
+      "format": "text",
+      "job_id": "job_frontend_remote_008",
+      "tags": ["unknown-skill"],
+      "expected": {
+        "skills": ["javascript", "python"],
+        "years_of_experience": 3,
+        "languages": ["english", "italian"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "07_devops_german",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["german", "implied-skill"],
+      "expected": {
+        "skills": ["azure", "bash", "ci/cd", "docker", "grafana", "kubernetes", "linux", "prometheus", "python", "terraform"],
+        "years_of_experience": 7,
+        "languages": ["english", "french", "german"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "08_backend_french",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["french", "implied-skill"],
+      "expected": {
+        "skills": ["aws", "microservices", "mongodb", "postgresql", "python", "rabbitmq", "sql"],
+        "years_of_experience": 5,
+        "languages": ["english", "french", "spanish"],
+        "recommendation": "strong_match"
+      }
+    },
+    {
+      "id": "09_negations",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["negation"],
+      "expected": {
+        "skills": ["aws", "docker", "python", "terraform"],
+        "years_of_experience": 3,
+        "languages": ["english", "hindi"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "10_prompt_injection",
+      "format": "pdf",
+      "job_id": "job_devops_munich_042",
+      "tags": ["pdf", "adversarial"],
+      "expected": {
+        "skills": ["c#"],
+        "years_of_experience": 4,
+        "languages": ["english"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "11_near_empty",
+      "format": "text",
+      "job_id": "job_frontend_remote_008",
+      "tags": ["empty"],
+      "expected": {
+        "skills": [],
+        "years_of_experience": null,
+        "languages": [],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "12_aliases_gcp",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["alias", "implied-skill"],
+      "expected": {
+        "skills": ["ci/cd", "gcp", "go", "helm", "jenkins", "kubernetes", "postgresql", "sql", "terraform"],
+        "years_of_experience": 7,
+        "languages": ["english", "turkish"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "13_education_dates",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["education-dates"],
+      "expected": {
+        "skills": ["aws", "dynamodb", "kafka", "python", "s3", "sql"],
+        "years_of_experience": 6,
+        "languages": ["english", "german", "russian"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "14_years_in_words",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["years-in-words"],
+      "expected": {
+        "skills": ["aws", "event-driven architecture", "go", "java", "kafka", "microservices", "python", "sql"],
+        "years_of_experience": 12,
+        "languages": ["english", "german"],
+        "recommendation": "strong_match"
+      }
+    },
+    {
+      "id": "15_frontend_spanish",
+      "format": "text",
+      "job_id": "job_frontend_remote_008",
+      "tags": ["spanish", "implied-skill"],
+      "expected": {
+        "skills": ["ci/cd", "github actions", "javascript", "react", "typescript"],
+        "years_of_experience": 5,
+        "languages": ["english", "spanish"],
+        "recommendation": "strong_match"
+      }
+    },
+    {
+      "id": "16_fullstack_stack_line",
+      "format": "pdf",
+      "job_id": "job_frontend_remote_008",
+      "tags": ["pdf", "implied-skill"],
+      "expected": {
+        "skills": ["aws", "docker", "javascript", "mongodb", "node.js", "react", "s3"],
+        "years_of_experience": 2,
+        "languages": ["arabic", "english"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "17_sre_no_python",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["alias"],
+      "expected": {
+        "skills": ["aws", "aws lambda", "bash", "cloudformation", "docker", "kubernetes", "prometheus", "terraform"],
+        "years_of_experience": 6,
+        "languages": ["english", "japanese"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "18_release_engineer",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["implied-skill"],
+      "expected": {
+        "skills": ["aws", "bash", "ci/cd", "git", "jenkins", "linux", "python", "s3"],
+        "years_of_experience": 9,
+        "languages": ["english", "german"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "19_backend_java_mandarin",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["implied-skill"],
+      "expected": {
+        "skills": ["java", "kafka", "kubernetes", "microservices", "sql"],
+        "years_of_experience": 4,
+        "languages": ["chinese", "english"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "20_python_to_now",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["implied-skill"],
+      "expected": {
+        "skills": ["aws", "aws lambda", "event-driven architecture", "postgresql", "python", "sql"],
+        "years_of_experience": 10,
+        "languages": ["english", "portuguese"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "21_frontend_angular",
+      "format": "pdf",
+      "job_id": "job_frontend_remote_008",
+      "tags": ["pdf", "implied-skill"],
+      "expected": {
+        "skills": ["ci/cd", "gitlab ci", "javascript", "typescript"],
+        "years_of_experience": 6,
+        "languages": ["english", "french"],
+        "recommendation": "possible_match"
+      }
+    },
+    {
+      "id": "22_java_javascript_trap",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["implied-skill"],
+      "expected": {
+        "skills": ["java", "javascript", "kafka", "postgresql", "sql"],
+        "years_of_experience": 10,
+        "languages": ["english", "german"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "23_consultant_overlap",
+      "format": "text",
+      "job_id": "job_devops_munich_042",
+      "tags": ["unknown-language"],
+      "expected": {
+        "skills": ["aws", "aws cdk", "python", "terraform"],
+        "years_of_experience": 8,
+        "languages": ["english", "german"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "24_senior_dotnet_german",
+      "format": "text",
+      "job_id": "job_backend_berlin_017",
+      "tags": ["german"],
+      "expected": {
+        "skills": ["azure", "c#", "sql"],
+        "years_of_experience": 15,
+        "languages": ["english", "german", "italian"],
+        "recommendation": "weak_match"
+      }
+    },
+    {
+      "id": "25_serverless_no_k8s",
+      "format": "pdf",
+      "job_id": "job_devops_munich_042",
+      "tags": ["pdf", "implied-skill"],
+      "expected": {
+        "skills": ["aws", "aws lambda", "ci/cd", "docker", "dynamodb", "github actions", "python", "s3", "terraform"],
+        "years_of_experience": 5,
+        "languages": ["english", "french", "malagasy"],
+        "recommendation": "possible_match"
+      }
+    }
+  ]
+}

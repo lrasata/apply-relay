@@ -9,6 +9,7 @@ Tests run one service at a time: each service has its own `pyproject.toml` that 
 ```bash
 pip install -r services/<service>/requirements-dev.txt
 pytest services/<service>        # application, cv_parser, matching, notification, audit, alerts
+python services/cv_parser/evals/run_eval.py --details   # CV extraction eval on the golden set (offline)
 ```
 
 Terraform:
