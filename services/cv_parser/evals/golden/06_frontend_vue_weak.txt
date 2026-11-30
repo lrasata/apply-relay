@@ -1,0 +1,11 @@
+Taylor Dummy
+Web Developer
+
+3 years of experience as a web developer.
+
+Experience
+Web Developer, Example Shop, 2023 - present
+- Vue.js storefront, JavaScript, Sass
+- Some Python scripts for data exports
+
+Languages: English, Italian (native)

@@ -1,0 +1,16 @@
+Sam Placeholder
+Platform Engineer
+sam.placeholder@example.com
+
+Profile
+Platform engineer, 4 years of experience.
+
+Experience
+Platform Engineer, Example Media, 2023 - present
+- Run containerised services on AWS ECS Fargate with Docker
+- Terraform modules for networking and IAM
+- Pipelines in GitLab CI; scripting in Python and Bash
+Junior Sysadmin, Example Hosting, 2022 - 2023
+- Linux servers, Ansible playbooks
+
+Languages: English, Dutch (native)

@@ -1,0 +1,10 @@
+Logan Placeholder
+Build & Release Engineer
+
+Experience
+Release Engineer, Example Automotive, 2017 - present
+- Continuous integration and delivery for embedded Linux
+- Jenkins, Git, Bash, Python
+- Artifact storage on S3
+
+Languages: German (native), English

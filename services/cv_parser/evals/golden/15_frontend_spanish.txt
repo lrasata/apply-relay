@@ -1,0 +1,9 @@
+Lucía Prueba
+Desarrolladora Frontend
+
+Experiencia
+Desarrolladora Frontend, Ejemplo SL, Madrid, 2021 - actualidad
+- Aplicaciones con React y TypeScript
+- Pruebas end-to-end y despliegue con GitHub Actions
+
+Idiomas: Español (nativo), Inglés (B2), Catalán

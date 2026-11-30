@@ -1,0 +1,13 @@
+Curriculum Vitae
+Camille Exemple
+Développeuse backend - camille.exemple@example.com
+
+Expérience professionnelle
+Développeuse backend, Exemple SAS, Lyon, 2022 - présent
+- Microservices en Python (FastAPI) sur AWS
+- Bases de données PostgreSQL et MongoDB
+- Messagerie avec RabbitMQ
+Stage développement, Exemple Startup, 2021 - 2022
+
+Langues
+Français (langue maternelle), Anglais (courant), Espagnol (notions)

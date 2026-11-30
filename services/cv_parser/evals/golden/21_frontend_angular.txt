@@ -1,0 +1,9 @@
+Sky Example
+Frontend Developer
+
+Experience
+Frontend Developer, Example Public Services, 2020 - present
+- Angular and TypeScript, RxJS
+- Jest tests, CI/CD with GitLab CI
+
+Languages: English, French

@@ -1,0 +1,12 @@
+Casey Fictional
+Java Developer
+
+Experience
+Java Developer, Example Bank, 2019 - present
+- Spring Boot services, Oracle SQL, RabbitMQ
+- Deployments to Azure with Jenkins
+
+Education
+BSc Computer Science, Example University, 2015 - 2019
+
+Languages: English, Polish (native)

@@ -1,0 +1,13 @@
+Parker Example
+Data Engineer
+
+Education
+MSc Data Science, Example University, 2014 - 2016
+BSc Mathematics, Example College, 2011 - 2014
+
+Experience
+Data Engineer, Example Analytics, 2020 - present
+- Python, SQL and Kafka pipelines on AWS
+- DynamoDB and S3 data lake
+
+Languages: English, Russian (native), German (A2)

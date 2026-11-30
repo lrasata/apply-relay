@@ -1,0 +1,11 @@
+Morgan Mock
+Frontend Engineer | morgan.mock@example.com
+
+Experience
+Frontend Engineer, Example Travel, remote, 2020 - present
+- React and TypeScript single-page apps
+- Node.js BFF layer, deployed to AWS via GitHub Actions
+Web Developer, Example Agency, 2018 - 2020
+- JavaScript, HTML, CSS
+
+Languages: English, Spanish (native), Portuguese (B2)

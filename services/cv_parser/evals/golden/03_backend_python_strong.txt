@@ -1,0 +1,14 @@
+Riley Testperson
+Backend Engineer - riley.testperson@example.com
+
+8 years of experience building backend systems in Python.
+
+Experience
+Backend Engineer, Example Payments, Berlin, 2021 - present
+- Event-driven microservices on AWS: Lambda, SQS, DynamoDB
+- Kafka consumers for payment events
+- PostgreSQL schema design and query tuning
+Software Engineer, Example Insurance, 2018 - 2021
+- Django REST APIs, SQL reporting, Docker
+
+Languages: English, German (B1)

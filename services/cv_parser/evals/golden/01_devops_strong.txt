@@ -1,0 +1,19 @@
+Jordan Sample
+DevOps Engineer | jordan.sample@example.com | +49 89 0000 0001
+
+Summary
+DevOps engineer with 6 years of experience running production workloads on AWS.
+
+Experience
+Senior DevOps Engineer, Example Logistics GmbH, Munich, 01/2022 - present
+- Run 40 services on Amazon EKS, packaged with Docker and deployed with Helm
+- Infrastructure as code with Terraform; CI/CD pipelines in GitHub Actions
+- Monitoring with Prometheus and Grafana
+DevOps Engineer, Sample Retail AG, 2020 - 2021
+- Automated backups to S3 with Python and AWS Lambda
+
+Skills
+AWS, Terraform, Python, Docker, Kubernetes, Linux, Bash
+
+Languages
+English (fluent), German (C1)

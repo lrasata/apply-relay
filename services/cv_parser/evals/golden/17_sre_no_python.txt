@@ -1,0 +1,10 @@
+Harper Mock
+Site Reliability Engineer
+
+Experience
+SRE, Example Streaming, 2020 - present
+- AWS (EC2, Lambda functions, CloudFormation), Kubernetes on EKS
+- Docker images, Terraform, Prometheus alerting
+- Shell scripting
+
+Languages: English, Japanese (B1)

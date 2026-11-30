@@ -28,12 +28,17 @@ All in [`extraction.py`](src/cv_parser_service/extraction.py), deliberately simp
 
 Text comes from `pypdf` for PDFs. Scanned PDFs (images only) yield no text; Amazon Textract would be the upgrade path. The event contract stays the same if this module is later replaced by an LLM or Amazon Comprehend.
 
+## How well it works
+
+[`evals/`](evals/) holds a golden set of 25 synthetic CVs with human-checked labels. The keyword extractor's current scores are in [`evals/baseline.json`](evals/baseline.json): skill F1 0.92, years within ±1 for 76% of CVs, and 64% of recommendations agree with the labels. It misses implied skills (Lambda → `aws lambda`, PostgreSQL → `sql`), counts education dates as experience, misreads negations ("no Kubernetes experience yet") and is fooled by the prompt-injection CV. `pytest` fails if any of these numbers drop.
+
 ## Code
 
 ```
 src/cv_parser_service/
 ├── extraction.py   # text extraction and keyword rules (no AWS)
 └── handler.py      # SQS batch handler: S3, DynamoDB, SNS
+evals/              # golden CVs, labels and the eval harness (not in the Lambda package)
 tests/              # pytest + moto; test PDFs are generated in tests/pdfs.py
 ```
 

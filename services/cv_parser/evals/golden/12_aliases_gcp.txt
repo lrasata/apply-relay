@@ -1,0 +1,10 @@
+Quinn Alias
+Cloud Engineer
+
+Experience
+Cloud Engineer, Example Telco, 2019 - present
+- k8s on GKE, infrastructure in Google Cloud with Terraform
+- Golang services, Postgres, Helm charts
+- CI with Jenkins
+
+Languages: English, Turkish (native)

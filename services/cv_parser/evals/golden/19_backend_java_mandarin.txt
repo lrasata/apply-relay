@@ -1,0 +1,9 @@
+Wei Sample
+Backend Developer
+
+Experience
+Backend Developer, Example Commerce, 2022 - present
+- Java microservices, MySQL, Redis, Kafka
+- Deployed on Kubernetes
+
+Languages: Mandarin (native), English (C1)
